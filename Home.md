@@ -56,4 +56,3 @@ GammaLedger welcomes community contributions! See our [Contributing Guide](Contr
 
 - **GitHub Issues**: [Link to issues page]
 - **Discussions**: [Link to discussions]
-- **Contact**: [Your preferred contact method]
